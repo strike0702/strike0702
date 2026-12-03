@@ -24,18 +24,34 @@ Backend and systems engineer based in Bangalore. B.Tech in Electrical Engineerin
 
 ### Experience
 
-| Role | Organization | Focus | When |
-|---|---|---|---|
-| **Member of Technical Staff** | Oracle | Incident Snapshot feature end to end, agentic Slack incident assistant, workflow observability | 2025 – 2026 |
-| **Software Intern** | Oracle | Automated testing for the OCI Network Load Balancer (Java, Terraform) | 2024 |
+#### Member of Technical Staff · Oracle · 2025 – 2026
+
+Built backend and AI-powered systems for Oracle Cloud Infrastructure on **AutoNOC**, an incident orchestration platform handling **150+ incidents** and **200+ remediation workflows** daily across **7+ production realms**.
+
+- Developed backend services and REST APIs in Java across a microservices architecture, including the Incident Snapshot feature end to end
+- Proposed and designed an AI-powered Slack incident assistant that uses RAG over runbooks and historical incident data, tool calling and automated escalation to help engineers resolve customer issues faster
+
+`Java` `REST APIs` `PostgreSQL` `Docker` `OAuth2/OIDC` `Microservices` `RAG` `Tool Calling`
+
+#### Software Intern · Oracle · 2024
+
+- Built automated testing utilities in Java and Terraform for the OCI Network Load Balancer
 
 ---
 
 ### Featured Projects
 
 | Project | What it does | Stack |
-|---|---|---|
-| **[Debt Settlement Agent](https://github.com/strike0702/Debt-Settlement-Agent)** | Voice and text agent where code decides every move and the model only parses and phrases | `Voice AI` `LLM` `AWS` |
+|
+
+<p align="center">
+  <a href="https://13-236-102-216.sslip.io/?scenario=easy_deal&view=operator"><img src="https://raw.githubusercontent.com/strike0702/Debt-Settlement-Agent/main/docs/assets/demo.gif" width="90%" alt="Debt Settlement Agent demo" /></a>
+  <br>
+  <sub><i>Debt Settlement Agent on a simulated call. Click to open the live demo.</i></sub>
+</p>
+
+---|---|---|
+| **[Debt Settlement Agent](https://github.com/strike0702/Debt-Settlement-Agent)** | Voice and text agent where code decides every move and the model only parses and phrases | `Python` `FastAPI` `Pydantic` `Pipecat` `Deepgram` `WebRTC` `Claude` `Groq` `React` `TypeScript` `Tailwind CSS` `SQLite` `AWS EC2` |
 | **[CareerFlow](https://github.com/strike0702/careerflow)** | AI-powered job application platform with a streaming, tool-calling copilot | `Java 21` `Spring Boot` `React` `Kafka` `Redis` `Kubernetes` |
 | **[Passenger Re-accommodation](https://github.com/strike0702/Passenger-Re-Accommodation-for-a-planned-Schedule-Change)** | Airline schedule-change optimizer modeled as a QUBO (Inter-IIT Tech Meet) | `C++` `Python` `D-Wave` |
 | **[IoT Intrusion Detection](https://github.com/strike0702/quantization-aware-iot-intrusion-detection)** | Quantization-aware ACNN-LSTM with over 99% accuracy in a 96 KB INT8 edge model | `Python` `Quantization` `Edge ML` |
