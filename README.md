@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E2A47,100:1F6FEB&height=200&section=header&text=Shreyan%20Bagchi&fontSize=48&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20Systems&descAlignY=62" width="100%" alt="Shreyan Bagchi" />
+  <img src="banner.svg" width="100%" alt="Shreyan Bagchi" />
 </p>
 
 <p align="center">
@@ -55,10 +55,6 @@ Backend and systems engineer based in Bangalore. B.Tech in Electrical Engineerin
 <p align="center">
   <img src="https://img.shields.io/github/followers/strike0702?style=for-the-badge&color=1F6FEB&logo=github" alt="followers" />
   <img src="https://komarev.com/ghpvc/?username=strike0702&style=for-the-badge&color=1F6FEB&label=PROFILE+VIEWS" alt="profile views" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=strike0702&bg_color=ffffff&color=0E2A47&line=1F6FEB&point=D0801E&area=true&hide_border=true&height=280" width="95%" alt="activity graph" />
 </p>
 
 <p align="center">
