@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Shreyan Bagchi" />
+  <img src="banner.svg?v=2" width="100%" alt="Shreyan Bagchi" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=620&lines=Distributed+backends+in+Java+and+Python;LLM+agents+and+RAG+systems;Codeforces+Expert+%C2%B7+CodeChef+4-Star" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=620&lines=AI+agents%2C+LLMs+and+RAG+systems;Backends+in+C%2B%2B%2C+Java+and+Python;Codeforces+Expert+%C2%B7+CodeChef+4-Star" alt="typing" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ### About
 
-Backend and systems engineer based in Bangalore. B.Tech in Electrical Engineering from **IIT Bhubaneswar** (2025). Previously Member of Technical Staff at **Oracle**, working on a network automation platform for Oracle Cloud Infrastructure.
+AI and backend systems engineer based in Bangalore. B.Tech in Electrical Engineering from **IIT Bhubaneswar** (2025). Previously Member of Technical Staff at **Oracle**, working on a network automation platform for Oracle Cloud Infrastructure.
 
 - **Codeforces Expert** (max 1611) and **CodeChef 4-Star** (max 1833)
 - Interested in reliable backends, agentic systems and developer tooling
